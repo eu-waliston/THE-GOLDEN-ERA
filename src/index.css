@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { @apply bg-carvao text-marfim font-body leading-[1.8]; }
+  :focus-visible { outline: 2px solid #D5C5A3; outline-offset: 4px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+}
+@layer components {
+  .wrap { @apply mx-auto max-w-[1120px] px-5 sm:px-10; }
+  .mono { @apply font-mono text-xs tracking-wider text-champagne; }
+  .btn { @apply inline-block cursor-pointer border border-ouro px-8 py-3 font-mono text-xs tracking-[.16em] transition-colors hover:bg-ouro hover:text-carvao; }
+  .h2 { @apply mb-5 font-disp text-4xl leading-tight sm:text-6xl; }
+}
